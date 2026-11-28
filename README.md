@@ -1,4 +1,6 @@
-#PINTA
+**PINTA**
+
+
 Made by: Mark Christian R. Canata BSIS - 3A
 
 A paint program made with Python, Tkinter and Pillow. I added the required features to the sample code.
