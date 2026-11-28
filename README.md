@@ -2,17 +2,6 @@
 
 A paint program made with Python, Tkinter and Pillow. I added the required features to the sample code.
 
-![Screenshot](screenshot.png)
-
-## REQUIREMENTS COMPLETED
-
-- Bigger brush range
-- Undo button
-- Filled shapes
-- Extra shape tool (triangle)
-- Confirm before clearing
-- Quick colors
-
 ---
 
 ### Bigger brush range
